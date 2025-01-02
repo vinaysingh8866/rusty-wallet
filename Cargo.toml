@@ -1,0 +1,29 @@
+[package]
+name = "wallet-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name"]
+description = "A CLI-based Ethereum wallet written in Rust"
+
+[dependencies]
+clap = { version = "4.4.11", features = ["derive"] }
+tokio = { version = "1.35.1", features = ["full"] }
+ethers = { version = "2.0.11", features = ["rustls", "ws"] }
+serde = { version = "1.0.193", features = ["derive"] }
+serde_json = "1.0.108"
+anyhow = "1.0.75"
+thiserror = "1.0.50"
+dotenv = "0.15.0"
+dirs = "5.0.1"
+colored = "2.1.0"
+rand = "0.8.5"
+futures = "0.3.29"
+aes-gcm = "0.10.3"
+pbkdf2 = { version = "0.12.2", features = ["simple"] }
+hex = "0.4.3"
+rpassword = "7.3.1"
+spinners = "4.1.1"
+dialoguer = "0.11.0"
+console = "0.15.7"
+term_size = "0.3.2"
+ethers-solc = { version = "2.0.14", features = ["full"] }
