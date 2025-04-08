@@ -7,7 +7,7 @@ description = "A CLI-based Ethereum wallet written in Rust"
 
 [dependencies]
 clap = { version = "4.4.11", features = ["derive"] }
-tokio = { version = "1.35.1", features = ["full"] }
+tokio = { version = "1.43.1", features = ["full"] }
 ethers = { version = "2.0.11", features = ["rustls", "ws"] }
 serde = { version = "1.0.193", features = ["derive"] }
 serde_json = "1.0.108"
